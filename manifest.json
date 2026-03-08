@@ -1,10 +1,19 @@
 {
     "name": "First Extension",
-    "description": "Base level extension",
+    "description": "Base level extension Different try",
     "version": "1.0",
     "manifest_version": 3,
     "action": {
         "default_popup": "index.html",
         "default_icon": "./image/telegram.png"
+    },
+
+    "icons":{
+        "128":"./image/telegram.png"
+    },
+    
+    "chrome_url_overrides": {
+        "newtab": "newtab.html"
     }
+
 }
